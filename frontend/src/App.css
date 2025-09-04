@@ -63,7 +63,6 @@
   justify-content: flex-start;
   align-items: center;
   margin-bottom: 20px;
-  position: relative;
 }
 
 .user-name {
@@ -89,8 +88,8 @@
   transition: background-color 0.2s;
   box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
   position: absolute;
-  right: 0;
-  top: 0;
+  right: 20px;
+  top: 20px;
 }
 
 .add-button:hover {
