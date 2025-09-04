@@ -1,0 +1,87 @@
+.tally-marks {
+  position: relative;
+  min-height: 200px;
+  padding: 20px;
+}
+
+.tally-display {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tally-group {
+  position: relative;
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.tally-base {
+  letter-spacing: 2px;
+}
+
+.tally-cross {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: rotate(-20deg);
+  transform-origin: center;
+  color: #333;
+}
+
+.applications-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.application-item {
+  position: absolute;
+  width: 30px;
+  height: 40px;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.application-item:nth-child(1) { top: 20px; left: 20px; }
+.application-item:nth-child(2) { top: 20px; left: 50px; }
+.application-item:nth-child(3) { top: 20px; left: 80px; }
+.application-item:nth-child(4) { top: 20px; left: 110px; }
+.application-item:nth-child(5) { top: 20px; left: 140px; }
+.application-item:nth-child(6) { top: 20px; left: 175px; }
+.application-item:nth-child(7) { top: 20px; left: 205px; }
+.application-item:nth-child(8) { top: 20px; left: 235px; }
+.application-item:nth-child(9) { top: 20px; left: 265px; }
+.application-item:nth-child(10) { top: 20px; left: 295px; }
+
+.application-tooltip {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffd700;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 2px solid #333;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+  z-index: 10;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.application-tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #333;
+}
