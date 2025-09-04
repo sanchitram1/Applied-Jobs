@@ -6,30 +6,17 @@
 
 .tally-display {
   display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.tally-group {
-  position: relative;
-  display: inline-block;
+.tally-row {
   font-family: 'Courier New', monospace;
-  font-size: 24px;
+  font-size: 28px;
   font-weight: bold;
   color: #333;
-}
-
-.tally-base {
-  letter-spacing: 2px;
-}
-
-.tally-cross {
-  position: absolute;
-  top: 0;
-  left: 0;
-  transform: rotate(-20deg);
-  transform-origin: center;
-  color: #333;
+  letter-spacing: 4px;
+  line-height: 1.2;
 }
 
 .applications-overlay {
